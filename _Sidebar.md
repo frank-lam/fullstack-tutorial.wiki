@@ -1,1 +1,1 @@
-![](https://github.com/frank-lam/fullstack-tutorial/raw/master/pics/tipping.png)
+![](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/wechat-fullstack2.png)
