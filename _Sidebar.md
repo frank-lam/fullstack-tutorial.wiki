@@ -1,1 +1,1 @@
-**frank-lam/fullstack-tutorial** Wiki 官方文档
+![](https://github.com/frank-lam/fullstack-tutorial/raw/master/pics/tipping.png)
